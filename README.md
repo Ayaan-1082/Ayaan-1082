@@ -1,11 +1,13 @@
 # Ayaan Khan
 
-I'm an Integrated M.Tech. Software Engineering student at VIT Vellore. I build Python backends, developer tools, and projects that connect software to hardware.
+**Integrated M.Tech. in Software Engineering · VIT Vellore · Class of 2029**
 
-## Featured project
+I’m focused on backend engineering, especially API design, databases, and testing. I’m also interested in developer tooling and applied AI.
 
-**[BrailleTouch](https://github.com/Ayaan-1082/brailletouch)** converts printed text into tactile Braille. The project combines an ESP32 camera, a Python backend, a live WebSocket dashboard, and a six-motor Braille cell. It won the TECHNOMIND-2K26 national hackathon.
+## Technical skills
 
-## Interview practice
+- **Backend** · Python, FastAPI, Flask, REST APIs, WebSockets
+- **Databases** · SQL, PostgreSQL, MySQL
+- **Developer tools** · Git, Docker, Linux, GitHub Actions
 
-I keep my data structures and algorithms practice in my [LeetCode solutions repository](https://github.com/Ayaan-1082/leetcode).
+Open to software engineering internships in India for summer 2027 and remote internships year-round.
